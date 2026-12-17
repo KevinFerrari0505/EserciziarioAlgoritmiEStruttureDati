@@ -1,3 +1,5 @@
+package collections.lists;
+
 import java.util.Collection;
 import java.util.ConcurrentModificationException;
 import java.util.Iterator;
