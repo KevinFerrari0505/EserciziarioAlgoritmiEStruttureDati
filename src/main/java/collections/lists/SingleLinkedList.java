@@ -32,7 +32,6 @@ import java.util.NoSuchElementException;
  * {@code tail} costa O(1).</p>
  *
  * @param <E> tipo degli elementi
- * @author Luca Tesei
  */
 public class SingleLinkedList<E> implements List<E> {
 
