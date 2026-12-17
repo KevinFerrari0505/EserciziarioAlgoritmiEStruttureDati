@@ -1,4 +1,4 @@
-package collections.sets.tree;
+package collections.sets.tree.bst;
 
 import java.util.*;
 
